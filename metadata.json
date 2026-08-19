@@ -1,0 +1,6 @@
+{
+  "name": "Sarai Cortes Real Estate",
+  "description": "Premier real estate website for Sarai Cortes with Florida Realty Result in St. Cloud, Florida.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
